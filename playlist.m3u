@@ -1,5 +1,5 @@
 #EXTM3U
-# ⏰ Updated: 2026-12-21 10:44:36
+# ⏰ Updated: 2026-12-21 18:44:46
 #=================================
 # 📺 Live IPTV Playlist
 # 🖥️ Developed by: Ahammad Ali
@@ -7,12 +7,156 @@
 # 🕒 Last Updated: 2026-08-02 22:42:20 (BD Time)
 # 📺 IPTV Count:770+
 #=================================
+#EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
+https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_sports_ten_2_hd" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg",Sony Sports Ten 2 HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_sports_ten_1_hd" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_af6fa94170db0440e5fb2e94d8e78ad2_goplay_thumbnail1.jpg",Sony Sports Ten 1 HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-1-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="euro_sport_hd" tvg-name="Euro Sport HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png",Euro Sport HD
+https://iptvlive.ahmed-bd-org.workers.dev/euro-sport-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="star_news_hd" tvg-name="Star News HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ac1c088b56d992a6644ceaf52c85037e_goplay_star_news_bangladesh_logo.webp",Star News HD
+https://iptvlive.ahmed-bd-org.workers.dev/star-news-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="kbs_world" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png",KBS World
+https://iptvlive.ahmed-bd-org.workers.dev/kbs-world-1/index.m3u8
+#EXTINF:-1 tvg-id="nhk_world" tvg-name="NHK World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_a2f575cc18fd04612c17abb908b14a6c_goplay_nhk_world.png",NHK World
+https://iptvlive.ahmed-bd-org.workers.dev/nhk-world-1/index.m3u8
+#EXTINF:-1 tvg-id="cna" tvg-name="CNA" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp",CNA
+https://iptvlive.ahmed-bd-org.workers.dev/cna-1/index.m3u8
+#EXTINF:-1 tvg-id="cnn" tvg-name="CNN" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1dcd2141e57fbf909cf78b9c5e450900_goplay_cnn.png",CNN
+https://iptvlive.ahmed-bd-org.workers.dev/cnn-1/index.m3u8
+#EXTINF:-1 tvg-id="jamuna_tv" tvg-name="Jamuna TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0eb593da126b3f5586b07523213cada9_goplay_jamuna_tv_logosvg.webp",Jamuna TV
+https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="channel_24" tvg-name="Channel 24" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_434a11def0d35c6d5f3e170b2e7fdaef_goplay_logo_of_channel_24_bangladeshsvg.png",Channel 24
+https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
+#EXTINF:-1 tvg-id="independent_tv" tvg-name="Independent TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a16607ae021b9ae68a7c7da96ef08520_goplay_independent_tv.png",Independent TV
+https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="france_24" tvg-name="France 24" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_1594f96d96e49af1ca184865917f715e_goplay_france_24_logo_2013svg.png",France 24
+https://iptvlive.ahmed-bd-org.workers.dev/france-24-1/index.m3u8
+#EXTINF:-1 tvg-id="euro_news" tvg-name="Euro News" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_6cbab33ce2fd023aa84a1eefec8013c7_goplay_euro_news.png",Euro News
+https://iptvlive.ahmed-bd-org.workers.dev/euro-news-1/index.m3u8
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9d6db58c5e73dbe4cba8b1f2103ff37a_goplay_cgtn.png",CGTN
+https://iptvlive.ahmed-bd-org.workers.dev/cgtn-1/index.m3u8
+#EXTINF:-1 tvg-id="tv5_monde" tvg-name="TV5 Monde" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9250dd584e0d0121c45229a193c4d40e_goplay_tv5monde_logo.png",TV5 Monde
+https://iptvlive.ahmed-bd-org.workers.dev/tv5-monde-1/index.m3u8
+#EXTINF:-1 tvg-id="trt_world" tvg-name="TRT World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_83dc7d7a1d636aa9045e8d58d45fd0ff_goplay_trt_world.png",TRT World
+https://iptvlive.ahmed-bd-org.workers.dev/trt-world-1/index.m3u8
+#EXTINF:-1 tvg-id="russia_today" tvg-name="Russia Today" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_f307f5f0cf1a3d3f8d08b0047f36de5e_goplay_rt.png",Russia Today
+https://iptvlive.ahmed-bd-org.workers.dev/russia-today-1/index.m3u8
+#EXTINF:-1 tvg-id="dw_tv_asia" tvg-name="DW TV ASIA" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_d0091751bd40d9a64143e905b3346143_goplay_dw.png",DW TV ASIA
+https://iptvlive.ahmed-bd-org.workers.dev/dw-tv-asia-1/index.m3u8
+#EXTINF:-1 tvg-id="rtr_planeta" tvg-name="RTR Planeta" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_0b2d3557dc4d9f2662efadb9babcbad7_goplay_rtr_planeta.png",RTR Planeta
+https://iptvlive.ahmed-bd-org.workers.dev/rtr-planeta-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_anmol" tvg-name="Zee Anmol" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_91e5c02f768a89fd2261c4863ff3667b_goplay_1f05eec6_0454_4932_b8b5_4fc57f1ad78d.png",Zee Anmol
+https://iptvlive.ahmed-bd-org.workers.dev/zee-anmol-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_cafe_hd" tvg-name="Zee Cafe HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_3f444c12fb8036e614a6480fe0d98d6e_goplay_thumbnail.jpg",Zee Cafe HD
+https://iptvlive.ahmed-bd-org.workers.dev/zee-cafe-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_bangla" tvg-name="Zee Bangla" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_490166c66a4c6e6f960157aa423297cb_goplay_thumbnail.jpg",Zee Bangla
+https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_aath" tvg-name="Sony Aath" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_6256cf08603c88eeede97c20d3daae16_goplay_sony_aath.png",Sony Aath
+https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_sab_hd" tvg-name="Sony SAB HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_c5e3559930815055197d5346fa49fbbf_goplay_thumbnail.jpg",Sony SAB HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-name="Sony Entertainmaint HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg",Sony Entertainmaint HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-entertainmaint-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_entertainmaint_sd" tvg-name="Sony Entertainmaint SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_bc7401c38451eefbe0fbc092f62d99cb_goplay_thumbnail.jpg",Sony Entertainmaint SD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-entertainmaint-sd-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_tv" tvg-name="Zee TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3de6884775556b76a0b53b487f2c2f2a_goplay_zee_tv_2025.png",Zee TV
+https://iptvlive.ahmed-bd-org.workers.dev/zee-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="and_tv" tvg-name="And TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c8363d40c03860dd54ec8ce5dfe7d2_goplay_tv_2025svg.png",And TV
+https://iptvlive.ahmed-bd-org.workers.dev/and-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="hum_tv" tvg-name="Hum TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_e06d0f8c28fe786e08af5fef0401be0d_goplay_1765932.png",Hum TV
+https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="hum_sitarey" tvg-name="Hum Sitarey" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png",Hum Sitarey
+https://iptvlive.ahmed-bd-org.workers.dev/hum-sitarey-1/index.m3u8
+#EXTINF:-1 tvg-id="islamic_tv" tvg-name="Islamic TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png",Islamic TV
+https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="channel_1_hd" tvg-name="Channel 1 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_3d9200857004e4c889256ff6a962dc83_goplay_czanel_oozaner_logo.png",Channel 1 HD
+https://iptvlive.ahmed-bd-org.workers.dev/channel-1-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="channel_s_hd" tvg-name="Channel S HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",Channel S HD
+https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="rajdhani_tv" tvg-name="Rajdhani TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/02/18/images_1fedf13c4c31fe5b775188e77be9320d_goplay_thumbnail.jpg",Rajdhani TV
+https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="nexus_tv" tvg-name="Nexus TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_484e415f29a96429ceb5caab40bc6e64_goplay_nexus_tv_thumbnail.jpg",Nexus TV
+https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="mohona_tv" tvg-name="Mohona TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_a05838feeaf2e8a3fcb97ccdbed08135_goplay_mohona_tv_thumbnail.jpg",Mohona TV
+https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="global_tv_hd" tvg-name="Global TV HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",Global TV HD
+https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="channel_9" tvg-name="Channel 9" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
+https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
+#EXTINF:-1 tvg-id="bijoy_tv" tvg-name="Bijoy TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9e8659752403fc02569b1498da0a6dc9_goplay_bijoy_tv.png",Bijoy TV
+https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="bangla_tv_hd" tvg-name="Bangla TV HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_59436f12f311b2604377b053404dec39_goplay_bangla_tv.png",Bangla TV HD
+https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="asian_tv" tvg-name="Asian TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_76232b33acf48c015f1aecf7ee823b15_goplay_asian_tv_changed.png",Asian TV
+https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
+#EXTINF:-1 tvg-id="al_jazeera" tvg-name="Al Jazeera" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ffa66f6c95774c36936ff28678431ef7_goplay_aljazeera.png",Al Jazeera
+https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-1/index.m3u8
+#EXTINF:-1 tvg-id="cartoon_network_hd" tvg-name="Cartoon Network HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png",Cartoon Network HD
+https://iptvlive.ahmed-bd-org.workers.dev/cartoon-network-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="discovery_hd" tvg-name="Discovery HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
+https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="ifilm" tvg-name="Ifilm" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp",Ifilm
+https://iptvlive.ahmed-bd-org.workers.dev/ifilm-1/index.m3u8
+#EXTINF:-1 tvg-id="zing_sd" tvg-name="Zing SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1a3929a056d16fc2e291a1dbc6efe9bd_goplay_b7d41c66_4a92_4220_82f2_3b2dd2886560.png",Zing SD
+https://iptvlive.ahmed-bd-org.workers.dev/zing-sd-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_action" tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_5926bf808102e1229a5ca88eef70f851_goplay_zee_action_2025svg.webp",Zee Action
+https://iptvlive.ahmed-bd-org.workers.dev/zee-action-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_bangla_cinema" tvg-name="Zee Bangla Cinema" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg",Zee Bangla Cinema
+https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_max" tvg-name="Sony Max" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_e32e56760c9238d54c4d083eba29bbd9_goplay_thumbnail.jpg",Sony Max
+https://iptvlive.ahmed-bd-org.workers.dev/sony-max-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_pix_hd" tvg-name="Sony Pix HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_651fa871861df50c04ffe8046e94c946_goplay_thumbnail.jpg",Sony Pix HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-pix-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="b4u_music" tvg-name="B4u Music" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png",B4u Music
+https://iptvlive.ahmed-bd-org.workers.dev/b4u-music-1/index.m3u8
+#EXTINF:-1 tvg-id="b4u_movies" tvg-name="B4u Movies" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png",B4u Movies
+https://iptvlive.ahmed-bd-org.workers.dev/b4u-movies-1/index.m3u8
+#EXTINF:-1 tvg-id="zee_cinema_hd" tvg-name="Zee Cinema HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_008c9c1d3cb1877558402e77186779ca_goplay_1920x1080listb0707389e11d47edb651c329f76a0755.webp",Zee Cinema HD
+https://iptvlive.ahmed-bd-org.workers.dev/zee-cinema-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="and_picture" tvg-name="And Picture" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png",And Picture
+https://iptvlive.ahmed-bd-org.workers.dev/and-picture-1/index.m3u8
+#EXTINF:-1 tvg-id="movie_bangla" tvg-name="Movie Bangla" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3e8f47cddd77211f31f2bbff01514abf_goplay_moviebanglatv_logo_2.png",Movie Bangla
+https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-1/index.m3u8
+#EXTINF:-1 tvg-id="lotus_macau" tvg-name="Lotus Macau" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png",Lotus Macau
+https://iptvlive.ahmed-bd-org.workers.dev/lotus-macau-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_max_2" tvg-name="Sony Max 2" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a44175bbeaf80906baf0af347ddfdf45_goplay_sony_max_2.png",Sony Max 2
+https://iptvlive.ahmed-bd-org.workers.dev/sony-max-2-1/index.m3u8
+#EXTINF:-1 tvg-id="sony_max_hd" tvg-name="Sony Max HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/15/images_d0973e7bddfb87c002039249990c654b_goplay_sony_set_max.png",Sony Max HD
+https://iptvlive.ahmed-bd-org.workers.dev/sony-max-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="saudi_sunnah" tvg-name="Saudi Sunnah" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_fa345add92998f7f3b470b7e553d0e80_goplay_saudi_sunnah_tv_2009.webp",Saudi Sunnah
+https://iptvlive.ahmed-bd-org.workers.dev/saudi-sunnah-1/index.m3u8
+#EXTINF:-1 tvg-id="saudi_quran" tvg-name="Saudi Quran" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c671768617f611928fc6370678eeab_goplay_kna_alkran_alkrymsvg.png",Saudi Quran
+https://iptvlive.ahmed-bd-org.workers.dev/saudi-quran-1/index.m3u8
+#EXTINF:-1 tvg-id="hum_masala" tvg-name="Hum Masala" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png",Hum Masala
+https://iptvlive.ahmed-bd-org.workers.dev/hum-masala-1/index.m3u8
+#EXTINF:-1 tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India
+https://iptvlive.ahmed-bd-org.workers.dev/turbo-india-1/index.m3u8
+#EXTINF:-1 tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD
+https://iptvlive.ahmed-bd-org.workers.dev/tlc-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD
+https://iptvlive.ahmed-bd-org.workers.dev/id-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="discovery_science" tvg-name="Discovery Science" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png",Discovery Science
+https://iptvlive.ahmed-bd-org.workers.dev/discovery-science-1/index.m3u8
+#EXTINF:-1 tvg-id="animal_planet_hd" tvg-name="Animal Planet HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png",Animal Planet HD
+https://iptvlive.ahmed-bd-org.workers.dev/animal-planet-hd-1/index.m3u8
+#EXTINF:-1 tvg-id="discovery_sd" tvg-name="Discovery SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",Discovery SD
+https://iptvlive.ahmed-bd-org.workers.dev/discovery-sd-1/index.m3u8
+#EXTINF:-1 tvg-id="animal_planet_sd" tvg-name="Animal Planet SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",Animal Planet SD
+https://iptvlive.ahmed-bd-org.workers.dev/animal-planet-sd-1/index.m3u8
+#EXTINF:-1 tvg-id="arirang_world" tvg-name="Arirang World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",Arirang World
+https://iptvlive.ahmed-bd-org.workers.dev/arirang-world-1/index.m3u8
+#EXTINF:-1 tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD
+https://iptvlive.ahmed-bd-org.workers.dev/tlc-sd-1/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-name="Live Cricket" tvg-logo="https://i.ibb.co.com/rMBV1xX/images.jpg",Live Cricket
 https://iptvlive.ahmed-bd-org.workers.dev/live-cricket-1/index.m3u8
 #EXTINF:-1 tvg-id="Zee Bangla Cinema" tvg-name="Zee Bangla Cinema" tvg-logo="https://otapp.store/uploads/tv_image/sm/zee-bangla-cinema.png" group-title="Bangla",Zee Bangla Cinema
-https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-2/index.m3u8
 #EXTINF:-1 tvg-id="97" tvg-name="Jamuna TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560213832.png" group-title="News",Jamuna TV
-https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-2/index.m3u8
 #EXTINF:-1 tvg-id="185" tvg-name="DBC News HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png" group-title="News",DBC News HD
 https://iptvlive.ahmed-bd-org.workers.dev/dbc-news-hd-1/index.m3u8
 #EXTINF:-1 tvg-id="100" tvg-name="Bangla Vision" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735561344354.png" group-title="Entertainment",Bangla Vision
@@ -32,7 +176,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/atn-news-1/index.m3u8
 #EXTINF:-1 tvg-id="186" tvg-name="News 24 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186895850.png" group-title="News",News 24 HD
 https://iptvlive.ahmed-bd-org.workers.dev/news-24-hd-1/index.m3u8
 #EXTINF:-1 tvg-id="247" tvg-name="Independent TV " tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="News",Independent TV
-https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-2/index.m3u8
 #EXTINF:-1 tvg-id="134" tvg-name="Deepto TV HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png" group-title="Entertainment",Deepto TV HD
 https://iptvlive.ahmed-bd-org.workers.dev/deepto-tv-hd-1/index.m3u8
 #EXTINF:-1 tvg-id="188" tvg-name="Channel 9 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770188008067.png" group-title="Entertainment",Channel 9 HD
@@ -48,7 +192,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/somoy-tv-1/index.m3u8
 #EXTINF:-1 tvg-id="duronto-tv" tvg-name="DURONTO TV" tvg-logo="https://s3.aynaott.com/storage/1d3d06e02fc9ba45a990b65aebd04ebc" group-title="Bangla", DURONTO TV
 https://iptvlive.ahmed-bd-org.workers.dev/duronto-tv-1/index.m3u8
 #EXTINF:-1 tvg-id="bijoy-tv" tvg-name="BIJOY TV" tvg-logo="https://s3.aynaott.com/storage/589934eb6a1c264a0ee6bf6d82fad81c" group-title="Bangla", BIJOY TV
-https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-2/index.m3u8
 #EXTINF:-1 tvg-id="boishakhi-tv" tvg-name="BOISHAKHI TV" tvg-logo="https://s3.aynaott.com/storage/ec66cdf9538da75b08112f9ae2f151bc" group-title="Bangla", BOISHAKHI TV
 https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
 #EXTINF:-1 tvg-id="atn-bangla" tvg-name="ATN BANGLA" tvg-logo="https://s3.aynaott.com/storage/a4d2bbdb65b4abc239eaddedda1e5d22" group-title="Bangla", ATN BANGLA
@@ -58,7 +202,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/rtv-1/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/jagonews.jpg" group-title="Bangla",Jago News 24
 https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8
 #EXTINF:-1 tvg-name="Asian TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2015/12/asiantv.jpg" group-title="Bangla",Asian TV
-https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-2/index.m3u8
 #EXTINF:-1 tvg-name="G TV" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/Bangladesh/gtv-hd-bd.png" group-title="Bangla",G TV
 https://iptvlive.ahmed-bd-org.workers.dev/g-tv-1/index.m3u8
 #EXTINF:-1 tvg-id="0ac6af3d-acce-4d9d-9ce5-32d4b53f9326" tvg-name="Global TV" tvg-logo="https://s3.aynaott.com/storage/bda05e1c2173251baebc20ffe43dea0b" group-title="Bangla",Global TV
@@ -85,13 +229,13 @@ https://iptvlive.ahmed-bd-org.workers.dev/sananda-1/index.m3u8
 #EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2018/04/Anandatvupdate.jpg" group-title="Bangla",Ananda TV
 https://iptvlive.ahmed-bd-org.workers.dev/ananda-tv-1/index.m3u8
 #EXTINF:-1 tvg-name="Mohona TV" tvg-logo="https://i.imgur.com/ENyPcL0.png" group-title="Bangla",Mohona TV
-https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-2/index.m3u8
 #EXTINF:-1 tvg-name="Movie Bangla" tvg-logo="https://i.postimg.cc/wBN1BtXk/20251127_095813.png" group-title="Bangla",Movie Bangla
-https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-2/index.m3u8
 #EXTINF:-1 tvg-name="MY TV" tvg-logo="https://i.postimg.cc/HxGF4V2b/20250529_103226.png" group-title="Bangla",MY TV
 https://iptvlive.ahmed-bd-org.workers.dev/my-tv-1/index.m3u8
 #EXTINF:-1 tvg-name="Rajdhai Tv" tvg-logo="https://assets-prod.services.toffeelive.com/w_480,q_75,f_webp/KECGB54BuUSiBsg_dHyj/posters/58af9c58-ed80-458c-af13-cf381680cec6.png" group-title="Bangla",Rajdhani TV
-https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-2/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/c/cd/Ekushey_Television_logo_2000-2002%2C_2007.png" group-title="Bangla",Ekushey TV
 #https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/tracks-v1a1/mono.m3u8
 https://iptvlive.ahmed-bd-org.workers.dev/ekushey-tv-1/index.m3u8
@@ -177,7 +321,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/ananda-1/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/kXrYt6K3/20240822-230901.png",Bangla Tv
 https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-2/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/Tw4qxSqv/20240822-230126.png",Bijoy Tv
-https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-2/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-3/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/wB9kQDTZ/20240822-225812.png",My Tv
 https://iptvlive.ahmed-bd-org.workers.dev/my-tv-2/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/ry4QcVbh/20240822-231240.png",Green TV
@@ -185,7 +329,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/green-tv-2/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/xdj4TwHX/20240822-230629.png",Asian
 https://iptvlive.ahmed-bd-org.workers.dev/asian-1/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://i.postimg.cc/mr68ZtBn/20240822-231053.png",Movie Bangla
-https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-2/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-3/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-id="82" tvg-logo="https://i.postimg.cc/9fq1Q4Hz/20240825_070144.png",Me Tv
 https://iptvlive.ahmed-bd-org.workers.dev/me-tv-2/index.m3u8
 #EXTINF:-1 group-title="Bangladeshi" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg",SRK TV
@@ -198,7 +342,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/makkah-live-1/index.m3u8
 #EXTINF:-1 group-title="Islamic" tvg-logo="https://www.jagobd.com/wp-content/uploads/2020/05/Medina-Live.jpg",Medina Live
 https://iptvlive.ahmed-bd-org.workers.dev/medina-live-1/index.m3u8
 #EXTINF:-1 group-title="Islamic" tvg-logo="https://i.postimg.cc/J4nkLqHS/20260321_075216.png",Islamic TV
-https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-2/index.m3u8
 #EXTINF:-1 group-title="Islamic" tvg-logo="https://i.postimg.cc/vTYq396x/20250529-071345.png",Peace TV Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/peace-tv-bangla-1/index.m3u8
 #EXTINF:-1 group-title="Islamic" tvg-logo="https://i.postimg.cc/qqLNkFLg/20250531-104940.png",Iqra Bangla
@@ -236,7 +380,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/colors-bangla-hd-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/J0QXn2jh/20240823_020641.png",Enter 10 Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/enter-10-bangla-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/2yNd3WJ0/20240822-231606.png",Sony Aath
-https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-2/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/y88mJsQC/20240823_020415.png",Sun Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/sun-bangla-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",R Plus Gold
@@ -244,7 +388,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/r-plus-gold-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png",Jalsha Movies HD
 https://iptvlive.ahmed-bd-org.workers.dev/jalsha-movies-hd-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/dtBRtL99/20240822_231732.png",Zee Bangla Cinema
-https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-2/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-3/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/NfgTVQw2/20240823-020726.png",Akash Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/akash-bangla-1/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.postimg.cc/cCWYdSgj/20240823-020619.png",Khusbo Bangla
@@ -265,23 +409,23 @@ https://iptvlive.ahmed-bd-org.workers.dev/tv-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/XJ1SbVzN/20240823_022738.png",& Picture
 https://iptvlive.ahmed-bd-org.workers.dev/picture-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/x8BwX6QW/20240823_022929.png",Zee Tv
-https://iptvlive.ahmed-bd-org.workers.dev/zee-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/zee-tv-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png",Zee Cinema HD
-https://iptvlive.ahmed-bd-org.workers.dev/zee-cinema-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/zee-cinema-hd-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/52SzwQF1/20251222_220548.png",Zee Bollywood
 https://iptvlive.ahmed-bd-org.workers.dev/zee-bollywood-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png",HUM TV
-https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/XYfRvKzz/20240823_023036.png",Sony Television
 https://iptvlive.ahmed-bd-org.workers.dev/sony-television-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/XYfRvKzz/20240823_023036.png",Sony Television HD
 https://iptvlive.ahmed-bd-org.workers.dev/sony-television-hd-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/YS3BdNNW/20240823_022655.png",Sony Max HD
-https://iptvlive.ahmed-bd-org.workers.dev/sony-max-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/sony-max-hd-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/hP59QSrm/20240825_075205.png",Sony Max 2
-https://iptvlive.ahmed-bd-org.workers.dev/sony-max-2-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/sony-max-2-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",Sony Sab HD
-https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-2/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/13nLvxQx/20250630_050504.png",B4U Movie
 https://iptvlive.ahmed-bd-org.workers.dev/b4u-movie-1/index.m3u8
 #EXTINF:-1 group-title="Indian Hindi" tvg-logo="https://i.postimg.cc/tC7JLFj0/20240825_055845.png",Shemarooenterta
@@ -321,7 +465,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/bengali-beats-1/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/pdddb1bs/20250529_120025.png",Sangeet Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/sangeet-bangla-1/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/0N2VWksB/channels4-profile.jpg",B4U Music
-https://iptvlive.ahmed-bd-org.workers.dev/b4u-music-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/b4u-music-2/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/NFKqPkBP/image.png",PTC Music
 https://iptvlive.ahmed-bd-org.workers.dev/ptc-music-1/index.m3u8
 #EXTINF:-1 group-title="Music" tvg-logo="https://i.postimg.cc/t47SV77h/image.png",Epic Music
@@ -449,9 +593,9 @@ https://iptvlive.ahmed-bd-org.workers.dev/oman-sports-tv-1/index.m3u8
 # DOCUMENTARY
 # ==========================================
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://i.postimg.cc/43NXkFx5/20240823_023458.png",Animal Planet HD
-https://iptvlive.ahmed-bd-org.workers.dev/animal-planet-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/animal-planet-hd-2/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://i.postimg.cc/cJ90sMKN/20240823_023541.png",Discovery HD
-https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-2/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://i.postimg.cc/zvPTkPjH/IJH47f-J.png",Discover Pakistan
 https://iptvlive.ahmed-bd-org.workers.dev/discover-pakistan-1/index.m3u8
 #EXTINF:-1 group-title="Documentary" tvg-logo="https://i.postimg.cc/VN6PHrKZ/20240823_023950.png",National Geographic HD
@@ -469,7 +613,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/wion-1/index.m3u8
 #EXTINF:-1 tvg-name="TV9 Bangla" tvg-logo="https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c" group-title="News",TV9 Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/tv9-bangla-2/index.m3u8
 #EXTINF:-1 tvg-name="TRT World" tvg-logo="https://s3.aynaott.com/storage/f63d4aad95532175f7f44be439f74111" group-title="News",TRT World
-https://iptvlive.ahmed-bd-org.workers.dev/trt-world-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/trt-world-2/index.m3u8
 #EXTINF:-1 tvg-name="News Nation" tvg-logo="https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0" group-title="News",News Nation
 https://iptvlive.ahmed-bd-org.workers.dev/news-nation-1/index.m3u8
 #EXTINF:-1 tvg-name="India Today" tvg-logo="https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397" group-title="News",India Today
@@ -579,11 +723,11 @@ https://iptvlive.ahmed-bd-org.workers.dev/bangla-jago-1/index.m3u8
 #EXTINF:-1 tvg-id="star_jalsha_hd" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/Star_Jalsha_HD.png" group-title="Bangla",STAR JALSHA HD
 https://iptvlive.ahmed-bd-org.workers.dev/star-jalsha-hd-2/index.m3u8
 #EXTINF:-1 tvg-id="zee_bangla_cinema" tvg-logo="https://otapp.store/uploads/tv_image/sm/zee-bangla-cinema.png" group-title="Bangla",ZEE BANGLA CINEMA
-https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-3/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-cinema-4/index.m3u8
 #EXTINF:-1 tvg-id="zee_bangla_hd" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/kK2aX5UBrjBfS2_RBcKf/posters/ba5dd8dc-4f87-414a-b57f-c9ecdeda5253.png" group-title="Bangla",ZEE BANGLA HD
 https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-hd-2/index.m3u8
 #EXTINF:-1 tvg-id="sony_aath" tvg-name="Sony AATH" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_6b500d2d4c6979f37f2854565a68bcf0_playmist_sony_aath_logowine.jpg",Sony AATH
-https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-2/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-3/index.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://i.ibb.co.com/PCq6jWp/Enterr10-Bangla.jpg",Enterr 10 Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/enterr-10-bangla-1/index.m3u8
 #EXTINF:-1 tvg-id="jalsha_movies_hd" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/04/Jalsha_Movies_HD.png" group-title="Bangla",JALSHA MOVIES HD
@@ -605,7 +749,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/bangla-pulas-1/index.m3u8
 #EXTINF:-1 tvg-name="Republic Bangla" tvg-logo="https://cloudtv.akamaized.net/anyott/images/CMS_BD/a0f0b6fc-8cc5-4f48-a100-39e25638e9b0_180x180_R_Bangla.jpg",Republic Bangla
 https://iptvlive.ahmed-bd-org.workers.dev/republic-bangla-2/index.m3u8
 #EXTINF:-1 tvg-name="Hum TV" tvg-logo="https://i.ibb.co.com/Lkt2wF3/channels4-profile.jpg",Hum TV
-https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-2/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-3/index.m3u8
 #EXTINF:-1 tvg-name="8XM" tvg-logo="https://cloudtv.akamaized.net/anyott/images/CMS_BD/36901ffb-4320-4753-98a3-889763222ee6_180x180_8XM-Music-HD.jpg",8XM
 https://iptvlive.ahmed-bd-org.workers.dev/8xm-1/index.m3u8
 #EXTINF:-1 tvg-name="Hini Hits" tvg-logo="https://static.vecteezy.com/system/resources/previews/000/579/872/non_2x/music-symbols-logo-and-icons-template-vector.jpg",Hini Hits
@@ -613,7 +757,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/hini-hits-1/index.m3u8
 #EXTINF:-1 tvg-name="Jalwa Tv" tvg-logo="https://i.supaimg.com/0dc91d95-6d6b-41a8-a93f-88628861dd2f/cc192a9d-5509-4704-a8f4-ad0e55bf992e.jpg",Jalwa Tv
 https://iptvlive.ahmed-bd-org.workers.dev/jalwa-tv-1/index.m3u8
 #EXTINF:-1 tvg-name="CNA" tvg-logo="https://i.imgur.com/X3ukD5t.png" group-title="Albania",CNA
-https://iptvlive.ahmed-bd-org.workers.dev/cna-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/cna-2/index.m3u8
 #EXTINF:-1 tvg-name="News 24 Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/1024px-News_24_%28Albania%29.svg.png" group-title="Albania",News 24 Ⓢ
 https://iptvlive.ahmed-bd-org.workers.dev/news-24-2/index.m3u8
 #EXTINF:-1 tvg-name="Ora News" tvg-logo="https://i.imgur.com/ILZY5bJ.png" group-title="Albania",Ora News
@@ -1269,7 +1413,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/gb-news-1/index.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1074.png" group-title="UK",Bloomberg TV
 https://iptvlive.ahmed-bd-org.workers.dev/bloomberg-tv-1/index.m3u8
 #EXTINF:-1 tvg-name="Arirang World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/67cfa9368d2d135744732a3aed3baecb3fadcf13/countries/international/arirang-int.png" group-title="UK",Arirang World
-https://iptvlive.ahmed-bd-org.workers.dev/arirang-world-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/arirang-world-2/index.m3u8
 #EXTINF:-1 tvg-name="QVC Beauty Ⓢ" tvg-logo="https://i.imgur.com/ZBHtqk1.png" group-title="UK",QVC Beauty Ⓢ
 https://iptvlive.ahmed-bd-org.workers.dev/qvc-beauty-1/index.m3u8
 #EXTINF:-1 tvg-name="QVC Extra Ⓢ" tvg-logo="https://i.imgur.com/TIe5T9Z.png" group-title="UK",QVC Extra Ⓢ
@@ -1347,9 +1491,9 @@ https://iptvlive.ahmed-bd-org.workers.dev/rt-العربية-1/index.m3u8
 #EXTINF:-1 tvg-name="DW" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="News",DW
 https://iptvlive.ahmed-bd-org.workers.dev/dw-1/index.m3u8
 #EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/BB93NQP.png" group-title="News",Al Jazeera
-https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-2/index.m3u8
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://i.imgur.com/fMsJYzl.png" group-title="News",CGTN
-https://iptvlive.ahmed-bd-org.workers.dev/cgtn-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/cgtn-2/index.m3u8
 #EXTINF:-1 tvg-name="CBS News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png" group-title="News",CBS News
 https://iptvlive.ahmed-bd-org.workers.dev/cbs-news-2/index.m3u8
 #EXTINF:-1 tvg-name="India Today" tvg-logo="https://i.imgur.com/koFYddE.png" group-title="News",India Today
@@ -1363,7 +1507,7 @@ https://iptvlive.ahmed-bd-org.workers.dev/scripps-news-1/index.m3u8
 #EXTINF:-1 tvg-name="Global News" tvg-logo="https://i.imgur.com/xk1QOhW.png" group-title="News",Global News
 https://iptvlive.ahmed-bd-org.workers.dev/global-news-1/index.m3u8
 #EXTINF:-1 tvg-name="Russia Today Ⓖ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/512px-Russia-today-logo.svg.png" group-title="News",Russia Today Ⓖ
-https://iptvlive.ahmed-bd-org.workers.dev/russia-today-1/index.m3u8
+https://iptvlive.ahmed-bd-org.workers.dev/russia-today-2/index.m3u8
 #EXTINF:-1 tvg-name="CNN International" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="News",CNN International
 https://iptvlive.ahmed-bd-org.workers.dev/cnn-international-1/index.m3u8
 #EXTINF:-1 tvg-name="SABC News" tvg-logo="https://i.imgur.com/H9q3Q9d.png" group-title="News",SABC News
